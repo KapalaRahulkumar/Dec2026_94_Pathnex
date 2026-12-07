@@ -1,0 +1,4 @@
+# In today's session we got the basic idea about the cloud platform & why it is used.
+# We learned the AWS as our cloud platform
+# 2 hours - revised AWS concepts
+# 1 hour - practiced coding

@@ -1,0 +1,4 @@
+# Today was our last session of Linux.
+# We learned about the networking concepts and new commands like grep, init 0, init 6, ping, netstat, ipconfig, traceroute, curl, wget.
+# Also we learned the difference between TCP & UDP
+# We learned how to configure cronjobs.
