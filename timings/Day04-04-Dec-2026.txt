@@ -1,0 +1,5 @@
+# Today I learned about how to create user and group and hpw to add the user to a particular group.
+# I also learned about the commands like ps, top, kill, pgrep, zip and tar.
+# To know for how much time the process is on, to check this we can use uptime command.
+# 1 hr coding practice
+# 2 hrs revised the linux commands which have been taught in the 3 classes.
