@@ -1,0 +1,4 @@
+# In today's session we learned some most important concepts like IAM, VPC, Route53, S3 bucket, CloudTrail and Cloud watch.
+# In vpc we explore more about subnet, NACL, SG, Nat Gateway, Load balancer etc.
+# Today I did the revision of AWS around 3 hrs.
+# Did coding practice about 1 Hr.
