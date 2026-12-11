@@ -1,0 +1,4 @@
+# IN today's session we learned more about autoscaling, Lambda, many monitoring & security services like aws shield, aws WAF(Web Application Firewall), Amazon guard duty, Amazon Inspector, AWS KMS(key management service), AWS system manager and we also learned about the db related parts like RDS, Aurora, Dynamodb, AWS DMS(Database Migration service).
+
+# Did revision of the above topics for 2 hrs.
+# Did coding practice for 1 hr.
