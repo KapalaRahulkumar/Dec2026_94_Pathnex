@@ -1,0 +1,4 @@
+# In today's session we learned about EKS cluster configuration
+# Also learned about Deployment, ReplicaSet, StatefulSet & DaemonSet
+# I revisioned the topics about 4 hrs.
+# Did coding practice about 1 hr.
