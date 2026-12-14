@@ -1,0 +1,4 @@
+# In today's session we learned about how to create EKS cluster using Terraform.
+# We Learned about Label-Selector and Node affinity and Taint & toleration concepts.
+# Today I revised the concepts about 3 hrs.
+# Did coding practice for 1 hr.
