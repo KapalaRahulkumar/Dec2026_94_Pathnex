@@ -1,0 +1,6 @@
+# In todays's session we learned about Kubernetes
+# We understood the concept of Kubernetes architechture and how it works
+# We learned about API Server, Scheduler, ETCD, Controller Manager, Kubelet, Pod, Service Proxy etc.
+# Did coding practice for 1.5 hrs.
+# I'll revise all the Kubernetes concepts today.
+
