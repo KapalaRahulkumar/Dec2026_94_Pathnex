@@ -1,0 +1,3 @@
+# Today was our last class of Kubernetes
+# I did revision of the previously covered topics for about 4 hrs
+# Did coding practice for 1 hr.
