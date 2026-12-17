@@ -1,0 +1,4 @@
+# In today's session we learned about the concept of Helm
+# I did revision of the class for 2 hrs
+# Did coding practice for 1hr.
+
