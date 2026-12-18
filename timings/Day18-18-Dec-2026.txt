@@ -1,0 +1,3 @@
+# In today's session we learned about ArgoCD
+# I did coding practice for 1hr
+# I'll do the revision of today's topic. 
