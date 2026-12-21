@@ -1,0 +1,2 @@
+# In todays session we learned about IP Address and how it's configured
+# I revisioned the Docker concepts
