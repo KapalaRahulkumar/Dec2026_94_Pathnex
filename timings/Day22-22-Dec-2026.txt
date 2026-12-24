@@ -1,0 +1,5 @@
+# In today's session we learned about Ansible (COnfiguration management tool).
+# We learned how we can simplify complex tasks with consistency and scalability using Ansible.
+# Also learned to write ANsible Playbooks.
+# I revisioned these topics for 3 hrs.
+# Did codings practice for 1 hr.
