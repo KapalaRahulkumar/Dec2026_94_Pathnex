@@ -1,0 +1,3 @@
+# In today's class we learned the roles and responsibilities of a SRE(Site Reliability Engineer).
+# I revisioned the topics for 3hrs.
+# Did coding practice for 1hr.
