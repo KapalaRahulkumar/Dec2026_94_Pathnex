@@ -1,0 +1,3 @@
+# In today's session we learned about Kafka and it's workflow
+# I revised the topics for 3 hrs.
+# Did coding practice for 2hrs.
